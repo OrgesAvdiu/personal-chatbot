@@ -40,7 +40,8 @@ export default function Home() {
     setIsLoading(true);
 
     try {
-      const response = await axios.post('http://localhost:8001/api/chat/', {
+      // Backend runs on 8000 by default; adjust if you change runserver port
+      const response = await axios.post('http://localhost:8000/api/chat/', {
         message: userMessage,
       });
 
